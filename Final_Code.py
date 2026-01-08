@@ -10,7 +10,7 @@ from PIL import Image
 import time
 from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from dotenv import load_dotenv, find_dotenv
 import uuid
 from streamlit_webrtc import webrtc_streamer
@@ -222,7 +222,7 @@ def save_conversation_summary(user_id, summary, therapy_types=None):
         return False
 
 # Load prompts from YAML
-def load_prompts(file_path='H:\Project Session\Sarvam AI Task\Project Sukoon\prompts.yaml'):
+def load_prompts(file_path='prompts.yaml'):
     with open(file_path, 'r') as file:
         return yaml.safe_load(file)
 
